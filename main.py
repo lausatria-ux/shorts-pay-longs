@@ -1,9 +1,9 @@
 """Bitcoin Next Friday: one number, one reason."""
 import os
 
-CALL = "$94,800 next Friday: funding flipped negative after the flush, "
-REASON = "so shorts pay longs into thin holiday books; "
-INVALIDATION = "wrong on a 4H close under $89,500."
+CALL = "$94,800 next Friday: OKX funding -0.0013%/8h vs Binance +0.0049% — "
+REASON = "shorts pay, longs not euphoric, spot bid lifts thin holiday books; "
+INVALIDATION = "wrong under $89,500 4H."
 ENTRY = CALL + REASON + INVALIDATION
 
 
